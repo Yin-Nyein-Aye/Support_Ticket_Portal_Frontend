@@ -1,0 +1,130 @@
+.dashboard {
+  max-width: 1600px;
+  margin: auto;
+  padding: 30px;
+  font-family: Inter, sans-serif;
+  background: #f0f4fc;
+  min-height: 100vh;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 25px;
+}
+
+.logo h1 {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.tabs-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.tab-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 40px;
+  cursor: pointer;
+}
+
+.tab-btn.active {
+  background: #0a2540;
+  color: white;
+}
+
+.unified-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 25px;
+}
+
+.card,
+.conversation-detail-card {
+  background: white;
+  border-radius: 24px;
+  padding: 20px;
+}
+
+.ticket-item {
+  padding: 16px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+}
+
+.ticket-item.selected {
+  background: #eef4ff;
+}
+
+.reply-input,
+textarea,
+input,
+select {
+  width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid #ddd;
+  margin-top: 10px;
+}
+
+.send-btn {
+  margin-top: 12px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 40px;
+  background: #0a2540;
+  color: white;
+  cursor: pointer;
+}
+
+.empty-state,
+.empty-convo {
+  text-align: center;
+  padding: 40px;
+  color: gray;
+}
+
+.message-row {
+  margin-bottom: 16px;
+}
+
+.message-row.agent {
+  text-align: right;
+}
+
+.message-bubble {
+  display: inline-block;
+  padding: 12px 16px;
+  border-radius: 18px;
+  background: #eef4ff;
+}
+
+.message-row.agent .message-bubble {
+  background: #0a2540;
+  color: white;
+}
+
+.agent-badge {
+  position: relative;
+  cursor: pointer;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 60px;
+  right: 0;
+  width: 250px;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 15px;
+}
+
+.create-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
