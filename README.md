@@ -10,9 +10,10 @@ It interacts with the Laravel backend via REST APIs.
 
 ## 📚 Documentation
 
-* 📄 SRS Document: https://drive.google.com/<your-srs-link>
-* 📘 User Guide: https://drive.google.com/<your-user-guide-link>
-* 🧾 Technical Specification: https://drive.google.com/<your-tech-spec-link>
+* 📄 SRS Document
+* 📘 User Guide
+* 🧾 Technical Specification
+https://drive.google.com/drive/folders/177i7MNuK7o8RdLTyoek-ypXTLczekCaX
 
 ---
 
