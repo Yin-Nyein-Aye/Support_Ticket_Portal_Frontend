@@ -1,16 +1,99 @@
-# React + Vite
+# 💻 Support Ticket Portal – Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📖 Overview
 
-Currently, two official plugins are available:
+The frontend is a Single Page Application (SPA) built with React, providing an intuitive UI for managing support tickets.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+It interacts with the Laravel backend via REST APIs.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 📚 Documentation
 
-## Expanding the ESLint configuration
+* 📄 SRS Document: https://drive.google.com/<your-srs-link>
+* 📘 User Guide: https://drive.google.com/<your-user-guide-link>
+* 🧾 Technical Specification: https://drive.google.com/<your-tech-spec-link>
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🎯 Features
+
+* User authentication (Login/Register)
+* Manage tickets
+* Manage Organisation
+* Manage Agent
+* Comment system (public/private)
+* SLA status display
+* Role-based UI (Agent / Client)
+
+---
+
+## 🛠 Tech Stack
+
+* React
+* React Router
+* Axios
+* React Query
+* Tailwind CSS
+* Vite
+
+---
+
+## 🧩 Architecture
+
+[ React SPA ]
+↓
+[ Laravel API ]
+↓
+[ Database ]
+
+---
+
+## 🔌 API Configuration
+
+Create a `.env` file:
+
+```env
+VITE_API_URL=http://localhost:8000/api
+```
+
+---
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/Yin-Nyein-Aye/Support_Ticket_Portal_Frontend
+cd React-SupportDesk
+npm install
+npm run dev
+```
+
+---
+
+## 🌐 Access Application
+
+```bash
+http://localhost:5173
+```
+
+---
+
+## 🔐 Authentication Flow
+
+* Login → receive token
+* Store token in local storage
+* Attach token in API requests
+
+---
+
+## 🎨 UI Features
+
+* Responsive design
+* Role-based dashboards
+* Real-time state updates (React Query)
+
+---
+
+## 🔗 Backend Repository
+
+👉 https://github.com/Yin-Nyein-Aye/Support_Ticket_Portal_Backend
